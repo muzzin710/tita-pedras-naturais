@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Tita Pedras Naturais | Pulseiras Artesanais Masculinas</title>
+  <meta name="description" content="Pulseiras artesanais masculinas feitas com pedras naturais selecionadas: Hematita, Ametista, Olho de Tigre, Ônix e Quartzo. Design minimalista, exclusivo e sofisticado.">
+  <meta name="keywords" content="pulseira de pedra natural, pulseira masculina de pedra, pulseira hematita, pulseira ametista, pulseira olho de tigre, pulseira onix, pulseiras artesanais">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Tita Pedras Naturais | Pedras que carregam presença">
+  <meta property="og:description" content="Pulseiras feitas com pedras naturais selecionadas para acompanhar seu estilo todos os dias.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" style="background: linear-gradient(90deg, #9a7428 0%, #c9a14a 50%, #9a7428 100%) !important; color: #ffffff !important;">
+    <span><strong>Comece o Ano Novo renovando suas energias</strong> &nbsp;•&nbsp; Tudo com <strong>10% de desconto</strong> &nbsp;•&nbsp; Cupom <strong>TITA10</strong></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="#" class="brand-logo">
+        <span class="logo-title">Tita</span>
+        <span class="logo-sub">Pedras Naturais</span>
+      </a>
+
+      <!-- Navigation with Hover Dropdowns -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#inicio" class="nav-link active">Início</a></li>
+          <li class="has-dropdown">
+            <a href="#categorias" class="nav-link">Acessórios <span class="nav-chevron">▾</span></a>
+            <div class="nav-dropdown">
+              <a href="#produtos">Pulseiras</a>
+              <a href="#categorias">Tornozeleiras</a>
+              <a href="#categorias">Brincos</a>
+              <a href="#categorias">Anéis</a>
+              <a href="#categorias">Colares</a>
+              <a href="#categorias">Terços</a>
+              <a href="#categorias">Chaveiros</a>
+            </div>
+          </li>
+          <li class="has-dropdown">
+            <a href="#destaques" class="nav-link">Pedras <span class="nav-chevron">▾</span></a>
+            <div class="nav-dropdown">
+              <a href="#produtos" data-stone-nav="hematita">Hematita</a>
+              <a href="#produtos" data-stone-nav="ametista">Ametista</a>
+              <a href="#produtos" data-stone-nav="olho-de-tigre">Olho de Tigre</a>
+            </div>
+          </li>
+          <li><a href="#feedbacks" class="nav-link">Avaliações</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button id="cartTriggerBtn" class="btn-icon cart-trigger" aria-label="Abrir Carrinho">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        <button id="mobileNavToggle" class="btn-icon mobile-nav-toggle" aria-label="Abrir Menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Carousel Section -->
+  <section id="inicio" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag" id="heroTag">HEMATITA</span>
+        <h1 class="hero-title" id="heroTitle">Força, foco e equilíbrio no seu pulso.</h1>
+        <p class="hero-subtitle" id="heroSubtitle">
+          Nosso carro-chefe: pulseiras artesanais feitas principalmente em Hematita natural, com brilho metálico e presença marcante.
+        </p>
+        <div class="hero-actions">
+          <a href="#produtos" class="btn-primary" id="heroCta">Ver Catálogo Completo</a>
+          <a href="#destaques" class="btn-secondary">Escolher por Pedra</a>
+        </div>
+        <div class="hero-dots" id="heroDots">
+          <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-image-wrapper">
+          <img id="heroImg" src="images/pedra-hematita-studio.jpg" alt="Pedra natural Hematita">
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-title">100% Pedras Naturais</div>
+          <div class="hero-badge-desc">Garimpo consciente &amp; Lapidação artesanal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Trust Bar -->
+  <section class="benefits-bar">
+    <div class="container benefits-grid">
+      <div class="benefit-item">
+        <span class="benefit-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </span>
+        <div>
+          <div class="benefit-title">Frete Grátis</div>
+          <div class="benefit-desc">Acima de R$ 298 em produtos</div>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+        </span>
+        <div>
+          <div class="benefit-title">Pague Parcelado</div>
+          <div class="benefit-desc">Em até 3x sem juros no cartão</div>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <div>
+          <div class="benefit-title">5% OFF no Pix</div>
+          <div class="benefit-desc">Aprovação imediata</div>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        </span>
+        <div>
+          <div class="benefit-title">Compre pelo WhatsApp</div>
+          <div class="benefit-desc">Atendimento rápido e direto</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Stone Split: Hematita -->
+  <section class="hematita-feature">
+    <div class="container hematita-grid">
+      <div class="hematita-media">
+        <img src="images/hematita-8mm-modelo-3.jpg" alt="Pulseira de Hematita 8mm no pulso">
+      </div>
+      <div class="hematita-content">
+        <span class="section-label">Pedra Destaque</span>
+        <h2 class="about-title">Hematita: força, foco e equilíbrio.</h2>
+        <p class="about-text">
+          Conhecida pelo brilho metálico grafite e densidade marcante, a <strong>Hematita</strong> é tradicionalmente associada a benefícios como firmeza, concentração e equilíbrio no dia a dia.
+        </p>
+        <div class="hero-actions" style="margin-top: 1.5rem;">
+          <a href="#produtos" class="btn-primary" id="btnFilterHematita">Ver peças com Hematita</a>
+          <a href="#produtos" class="btn-secondary">Ver catálogo completo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Quick-Links: Joias com Pedras Naturais -->
+  <section id="categorias" class="categories-strip">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Combine do seu jeito</span>
+        <h2 class="section-title">Joias com pedras naturais</h2>
+        <p class="section-subtitle">Pulseiras, tornozeleiras, anéis, brincos, colares, terços e chaveiros artesanais.</p>
+      </div>
+      <div class="category-pills-grid">
+        <a href="#produtos" class="category-chip">Pulseiras</a>
+        <a href="#produtos" class="category-chip">Tornozeleiras</a>
+        <a href="#produtos" class="category-chip">Anéis</a>
+        <a href="#produtos" class="category-chip">Brincos</a>
+        <a href="#produtos" class="category-chip">Colares</a>
+        <a href="#produtos" class="category-chip">Terços</a>
+        <a href="#produtos" class="category-chip">Chaveiros</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight Section: Escolha sua Pedra -->
+  <section id="destaques" class="highlights-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Curadoria Mineral</span>
+        <h2 class="section-title">Escolha sua pedra</h2>
+        <p class="section-subtitle">Cada gema mineral possui textura, densidade e história visual própria.</p>
+      </div>
+
+      <div id="stoneHighlightsGrid" class="stone-cards-grid">
+        <!-- Dynamic Cards Inserted by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section: Products -->
+  <section id="produtos" class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Coleção Atelier</span>
+        <h2 class="section-title">Pulseiras de Pedras Naturais</h2>
+        <p class="section-subtitle">Acessórios de alta durabilidade montados artesanalmente com metais nobres.</p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-filter="all">Todas as Pedras</button>
+          <button class="filter-pill" data-filter="hematita">Hematita</button>
+          <button class="filter-pill" data-filter="ametista">Ametista</button>
+          <button class="filter-pill" data-filter="olho-de-tigre">Olho de Tigre</button>
+        </div>
+
+        <div class="sort-select-wrapper">
+          <select id="sortSelect" aria-label="Ordenar Produtos">
+            <option value="featured">Destaques</option>
+            <option value="price-asc">Menor Preço</option>
+            <option value="price-desc">Maior Preço</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productsGrid" class="products-grid">
+        <!-- Dynamic Products Inserted by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedbacks Section -->
+  <section id="feedbacks" class="feedbacks-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Quem comprou, recomenda</span>
+        <h2 class="section-title">Feedback dos clientes</h2>
+        <p class="section-subtitle">Avaliação média 4,9 de 5 estrelas em peças artesanais.</p>
+      </div>
+      <div class="feedbacks-grid">
+        <article class="feedback-card">
+          <div class="feedback-stars">★★★★★</div>
+          <p class="feedback-text">"A pulseira de Hematita 8mm tem um peso ótimo e o brilho metálico pessoalmente é ainda mais bonito. Entrega super rápida."</p>
+          <div class="feedback-author">Lucas M. — Hematita 8mm</div>
+        </article>
+        <article class="feedback-card">
+          <div class="feedback-stars">★★★★★</div>
+          <p class="feedback-text">"Comprei a Hematita São Bento para usar no dia a dia. Acabamento impecável nos detalhes da medalha e embalagem muito caprichada."</p>
+          <div class="feedback-author">Rafael S. — Hematita São Bento</div>
+        </article>
+        <article class="feedback-card">
+          <div class="feedback-stars">★★★★★</div>
+          <p class="feedback-text">"A Hematita com Olho de Tigre superou minhas expectativas, o efeito dourado na luz chama muita atenção. Recomendo demais!"</p>
+          <div class="feedback-author">Gabriel T. — Hematita &amp; Olho de Tigre</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Section: Conheça as Pedras -->
+  <section id="editorial" class="editorial-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Conheça as Pedras</h2>
+        <p class="section-subtitle">Explore a origem geológica, aparência mineral e simbolismo cultural de cada elemento.</p>
+      </div>
+
+      <div id="editorialGrid" class="editorial-grid">
+        <!-- Dynamic Editorial Cards Inserted by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Brand Section -->
+  <section id="sobre" class="about-section">
+    <div class="container about-grid">
+      <div>
+        <span class="section-label">Nossa História</span>
+        <h2 class="about-title">Pedras que carregam história, presença e equilíbrio.</h2>
+        <p class="about-text">
+          A <strong>Tita Pedras Naturais</strong> nasceu do fascínio pela <strong>Hematita</strong> e pelo universo da litoterapia. Desde a antiguidade, pedras naturais são utilizadas por diferentes culturas como símbolos de aterramento, foco e equilíbrio.
+        </p>
+        <p class="about-text">
+          Trazemos esse conhecimento tradicional em peças artesanais feitas para o dia a dia, unindo estética minimalista, presença marcante e respeito pela origem de cada mineral. <em>O uso de pedras naturais é complementar ao bem-estar e não substitui acompanhamento ou tratamento médico.</em>
+        </p>
+
+        <div class="about-stats">
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Gemas Autênticas</div>
+          </div>
+          <div>
+            <div class="stat-num">3x</div>
+            <div class="stat-label">Sem Juros no Cartão</div>
+          </div>
+          <div>
+            <div class="stat-num">+10k</div>
+            <div class="stat-label">Clientes Atendidos</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="background-color: var(--bg-sand); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-medium); max-width: 340px; margin: 0 auto;">
+        <img src="images/hematita-sao-bento-modelo-4.jpg" alt="Pulseira de Hematita São Bento no pulso" style="width: 100%; height: auto; display: block;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Action -->
+  <a href="https://wa.me/5531975237467?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20as%20pulseiras%20Tita%20Pedras%20Naturais." target="_blank" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-0.999 3.648 3.742-.981z"/></svg>
+  </a>
+
+  <!-- Product Details Modal Overlay -->
+  <div id="productModalOverlay" class="modal-overlay"></div>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawerBackdrop" class="cart-drawer-backdrop">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3 class="cart-header-title">Seu Carrinho</h3>
+        <button id="cartCloseBtn" class="btn-icon">✕</button>
+      </div>
+
+      <div class="free-shipping-bar">
+        <span id="freeShippingText">Frete Grátis nas compras acima de R$ 300</span>
+        <div class="progress-track">
+          <div id="freeShippingProgress" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div id="cartItemsList" class="cart-items-list">
+        <!-- Dynamic Items Inserted by JS -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="coupon-row">
+          <input type="text" id="couponInput" class="coupon-input" placeholder="Cupom (ex: TITA10)">
+          <button id="applyCouponBtn" class="btn-secondary" style="padding: 0.5rem 1rem;">Aplicar</button>
+        </div>
+
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal">R$ 0,00</span>
+        </div>
+
+        <div class="cart-total-row">
+          <span>Total:</span>
+          <span id="cartTotal">R$ 0,00</span>
+        </div>
+
+        <button class="btn-primary" style="width: 100%; margin-top: 1.25rem;" onclick="window.openCheckout()">
+          Finalizar Compra
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="sizeGuideOverlay" class="modal-overlay">
+    <div class="product-modal-card" style="grid-template-columns: 1fr; max-width: 600px; padding: 2rem;">
+      <button class="modal-close-btn" onclick="window.closeSizeGuide()">✕</button>
+      <h3 class="font-heading" style="font-size: 1.5rem; margin-bottom: 1rem;">Guia de Tamanho do Pulso</h3>
+      <p style="font-size: 0.875rem; color: var(--color-text-muted); margin-bottom: 1.5rem;">
+        Como medir seu pulso: Passe uma fita métrica flexível ou uma linha ao redor do pulso (logo abaixo do osso) e meça com uma régua.
+      </p>
+      
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.875rem;">
+        <thead>
+          <tr style="border-bottom: 2px solid var(--color-border); font-weight: 700;">
+            <th style="padding: 0.75rem 0;">Tamanho</th>
+            <th>Medida do Pulso (cm)</th>
+            <th>Caimento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 0.75rem 0; font-weight: 700;">P</td>
+            <td>16 cm a 17 cm</td>
+            <td>Pulso Fino</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 0.75rem 0; font-weight: 700;">M</td>
+            <td>18 cm a 19 cm</td>
+            <td>Pulso Médio (Padrão)</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 0.75rem 0; font-weight: 700;">G</td>
+            <td>20 cm a 21 cm</td>
+            <td>Pulso Largo</td>
+          </tr>
+          <tr>
+            <td style="padding: 0.75rem 0; font-weight: 700;">GG</td>
+            <td>22 cm ou mais</td>
+            <td>Pulso Extra Largo</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Checkout Modal Overlay -->
+  <div id="checkoutOverlay" class="modal-overlay">
+    <div class="product-modal-card" style="grid-template-columns: 1fr; max-width: 640px;">
+      <button class="modal-close-btn" onclick="window.closeCheckout()">✕</button>
+      <div id="checkoutContent"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <span class="logo-title" style="color: #FFF;">Tita</span>
+            <span class="logo-sub" style="color: #888;">Pedras Naturais</span>
+          </a>
+          <p class="footer-desc">
+            Atelier especializado em pulseiras de pedras naturais masculinas. Elegância minimalista, presença e sofisticação autêntica.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#destaques">Escolha sua Pedra</a></li>
+            <li><a href="#produtos">Coleção de Pulseiras</a></li>
+            <li><a href="#editorial">Revista de Pedras</a></li>
+            <li><a href="#sobre">Nossa História</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Atendimento</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5531975237467" target="_blank">WhatsApp Direct</a></li>
+            <li><a href="#">Atendimento@titapedrasnaturais.com.br</a></li>
+            <li><a href="#">Trocas e Devoluções Grátis</a></li>
+            <li><a href="#">Guia de Cuidados</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Formas de Pagamento</h4>
+          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; color: #BBB; font-size: 0.8125rem;">
+            <span style="background: #222; padding: 0.4rem 0.75rem; border-radius: 4px;">Pix (5% OFF)</span>
+            <span style="background: #222; padding: 0.4rem 0.75rem; border-radius: 4px;">Cartão de Crédito</span>
+            <span style="background: #222; padding: 0.4rem 0.75rem; border-radius: 4px;">Mercado Pago</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Tita Pedras Naturais. Todos os direitos reservados.</div>
+        <div>Desenvolvido com sofisticação & minimalismo.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript App -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
